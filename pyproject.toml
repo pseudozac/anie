@@ -15,7 +15,7 @@ dependencies = []
 
 [project.optional-dependencies]
 # Ed25519 is an opt-in capability; regular ANIE runtime stays stdlib-only.
-signing = ["cryptography>=46,<51"]
+signing = ["cryptography>=46,<52"]
 
 [project.scripts]
 anie = "anie.cli:main"
